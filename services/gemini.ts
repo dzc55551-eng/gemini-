@@ -1,6 +1,13 @@
 import { GoogleGenAI } from "@google/genai";
 import { ClothingItem, UserProfile, WeatherData } from "../types";
 
+// Declare process for TypeScript since we are using define in Vite
+declare const process: {
+  env: {
+    API_KEY: string;
+  }
+};
+
 const SYSTEM_INSTRUCTION = `
 你是一位专业的个人时尚造型师。你的任务是根据用户的衣柜库存、个人资料（性别、年龄、身高、体重）以及当地的实时天气情况，为用户提供最佳的穿搭建议。
 
