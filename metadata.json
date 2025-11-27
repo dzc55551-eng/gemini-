@@ -1,0 +1,9 @@
+{
+  "name": "AI 智能穿搭助手",
+  "description": "基于 Gemini 的智能穿搭助手，根据您的衣柜库存、个人档案及当地天气为您推荐最佳着装。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
